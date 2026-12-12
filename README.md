@@ -1,4 +1,6 @@
-# Krillion
+# Krillion (Final group project for Auburn's COMP3350 (2026 Fall Project 3)
+
+
 
 A trivia game for the PlayStation, made for our MIPS assembly course. It's written in MIPS R3000A assembly, assembled with [ARMIPS](https://github.com/Kingcom/armips), and run in PCSX-Redux.
 Each round has 7 prompts. Each prompt shows 4 options worth 10, 25, 50 or 100 points. Move the highlight with the D-pad and lock in an answer with **X** before the 12-second timer runs out.
